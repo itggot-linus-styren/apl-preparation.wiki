@@ -11,3 +11,6 @@ Labbade med Arduino teensy och installerade nödvändiga verktyg för att progra
 
 2018-12-18:
 Påbörjade skript som tar emot och skickar ut CAN meddelanden.
+
+2018-12-19:
+Möte på APL plats angående arbetsuppgifter vid förberedelse inför och under praktik.
