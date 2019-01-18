@@ -16,3 +16,6 @@ Kroppstemperaturen är ungefär 37 grader
 
 2019-01-14: Testade styra värmeelement från Arduino. Det funkar bra men viktigt att använda tjockare ledare som tål högre effekt. Nästa steg är att koppla in nätdel som kan ge 20A.
 ![](https://raw.githubusercontent.com/itggot-linus-styren/apl-preparation/wiki-images/IMG_20190114_134914.jpg)
+
+2019-01-17: Nätdel inkopplad och bytte från IRF510 till en BUZ12 för att ge högre effekt. BC547 transistor verkar ha lite problem med rise time om man har mosfet inkopplad. Bättre lösningen kan vara att bygga en high-side transistorsteg med P-kanal mosfet istället.
+![](https://raw.githubusercontent.com/itggot-linus-styren/apl-preparation/wiki-images/IMG_20190117_224247.jpg)
